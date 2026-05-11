@@ -1,0 +1,44 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    height:100vh;
+}
+
+
+header{
+    background-color:rgba(255, 205, 210);
+    height:20vh;
+}
+main{
+    display:flex;
+    height:60vh;
+}
+aside{
+    flex-grow:1;
+    background-color:rgba(225, 190, 231);
+}
+.main-right{
+    flex-grow:4;
+}
+nav{
+    height:20vh;
+    background-color:rgba(187, 222, 251);
+}
+article{
+    height:40vh;
+    background-color:rgba(220, 237, 200);
+}
+
+footer{
+    height:20vh;
+    background-color:rgba(255, 236, 179);
+}
+
+.flex{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
